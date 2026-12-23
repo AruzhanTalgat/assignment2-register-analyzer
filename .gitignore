@@ -1,0 +1,15 @@
+# Executable files
+*.exe
+*.o
+*.obj
+
+# Debug files
+*.pdb
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
